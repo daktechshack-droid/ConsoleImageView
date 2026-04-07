@@ -10,6 +10,10 @@
   <ItemGroup>
     <None Remove="images\Image1.JPG" />
     <None Remove="images\Image2.png" />
+    <None Remove="images\IMG_0792.png" />
+    <None Remove="images\IMG_1469.png" />
+    <None Remove="images\IMG_1470.png" />
+    <None Remove="images\one584.jpg" />
   </ItemGroup>
 
   <ItemGroup>
@@ -19,9 +23,22 @@
     <Content Include="images\Image2.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
+    <Content Include="images\IMG_0792.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\IMG_1469.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\IMG_1470.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\one584.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
     <PackageReference Include="System.Drawing.Common" Version="10.0.5" />
   </ItemGroup>
 

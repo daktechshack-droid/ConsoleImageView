@@ -89,6 +89,8 @@ namespace ConsoleImageView.MyLib
                     screen.AppendLine();
             }
             Console.OutputEncoding = System.Text.Encoding.UTF8;
+            screen.Append("\u001b[0m");
+
             Console.Write(screen.ToString());
         }
     }
